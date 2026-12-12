@@ -1,5 +1,8 @@
 # roger
 
+> [!NOTE]
+> **This tool is archived.** Its features now live in the Expansion maker of [Roger](https://github.com/psrpinto/roger), a companion app for MPCs.
+
 `roger` batch-converts drum sample packs into MPC Expansions. It's intended for use with sample packs that already provide samples split into _kits_, where one folder contains all samples for a single kit. Examples of such packs are the Samples From Mars packs.
 
 - Creates 16-pad drum programs with samples automatically assigned to pads by type (kick, snare, hihat, etc.)
