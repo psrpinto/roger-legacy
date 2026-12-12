@@ -11,8 +11,6 @@
 - Use your own drum program as a template to keep pad colors and other settings consistent across all programs
 - Configurable pad layout and drum type detection
 
-<video src="https://github.com/user-attachments/assets/294e9a2f-f1e7-45c1-bd61-4143ef09cd09" controls></video>
-
 ## Installation
 
 [Download the latest release](https://github.com/psrpinto/roger/releases/latest) for your platform and extract the zip. `roger` is a terminal-based application, so you launch it from the terminal.
